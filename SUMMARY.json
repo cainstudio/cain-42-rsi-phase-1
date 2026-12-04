@@ -1,0 +1,154 @@
+{
+ "schema": "cain42.rsi_phase.summary.v1",
+ "cells": {
+  "6|4|EVOLVED": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|4|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|4|RANDOM": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|4|ORACLE": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|8|EVOLVED": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|8|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|8|RANDOM": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|8|ORACLE": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|16|EVOLVED": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|16|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|16|RANDOM": {
+   "mean": 0,
+   "n": 60
+  },
+  "6|16|ORACLE": {
+   "mean": 0,
+   "n": 60
+  },
+  "12|4|EVOLVED": {
+   "mean": 2.3,
+   "n": 60
+  },
+  "12|4|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "12|4|RANDOM": {
+   "mean": 2.7167,
+   "n": 60
+  },
+  "12|4|ORACLE": {
+   "mean": 7.55,
+   "n": 60
+  },
+  "12|8|EVOLVED": {
+   "mean": 3.4,
+   "n": 60
+  },
+  "12|8|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "12|8|RANDOM": {
+   "mean": 3.8,
+   "n": 60
+  },
+  "12|8|ORACLE": {
+   "mean": 7.5,
+   "n": 60
+  },
+  "12|16|EVOLVED": {
+   "mean": 3.25,
+   "n": 60
+  },
+  "12|16|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "12|16|RANDOM": {
+   "mean": 3.65,
+   "n": 60
+  },
+  "12|16|ORACLE": {
+   "mean": 7.35,
+   "n": 60
+  },
+  "24|4|EVOLVED": {
+   "mean": 2.3,
+   "n": 60
+  },
+  "24|4|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "24|4|RANDOM": {
+   "mean": 2.75,
+   "n": 60
+  },
+  "24|4|ORACLE": {
+   "mean": 11.55,
+   "n": 60
+  },
+  "24|8|EVOLVED": {
+   "mean": 4.1,
+   "n": 60
+  },
+  "24|8|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "24|8|RANDOM": {
+   "mean": 5.55,
+   "n": 60
+  },
+  "24|8|ORACLE": {
+   "mean": 11.4,
+   "n": 60
+  },
+  "24|16|EVOLVED": {
+   "mean": 7,
+   "n": 60
+  },
+  "24|16|FROZEN": {
+   "mean": 0,
+   "n": 60
+  },
+  "24|16|RANDOM": {
+   "mean": 7.0667,
+   "n": 60
+  },
+  "24|16|ORACLE": {
+   "mean": 11.05,
+   "n": 60
+  }
+ },
+ "campaigns": 180,
+ "rows": 2160,
+ "sealed_tasks_per_arm_gen": 12,
+ "gens": 3,
+ "wall_s": 15.94
+}

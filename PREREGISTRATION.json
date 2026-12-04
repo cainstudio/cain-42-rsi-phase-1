@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.rsi_phase.prereg.v1",
+ "study": "RSI-PD-1",
+ "title": "Compounding phase diagram: capacity and selection signal",
+ "frozen_at": "2026-12-04T13:14:11.013705Z",
+ "salt_commitment": "cdd034200bd8163157159909bfc7f94e321136a85b6a6d7f8cf350b373889472",
+ "design": {
+  "substrate": "6 fixed permutations on 16 points; depth-3 targets; library of permutation tables",
+  "capacities": [
+   6,
+   12,
+   24
+  ],
+  "dev_sizes": [
+   4,
+   8,
+   16
+  ],
+  "generations": 3,
+  "seeds": 20,
+  "sealed_per_gen": 12,
+  "arms": [
+   "EVOLVED",
+   "FROZEN",
+   "RANDOM",
+   "ORACLE"
+  ],
+  "cells": 9,
+  "campaigns": 180,
+  "rows": 2160
+ },
+ "hypotheses": {
+  "H1_compounding": {
+   "test": "paired by seed, EVOLVED > FROZEN, cap in {12,24}",
+   "sesoi": 0.05
+  },
+  "H2_capacity": {
+   "test": "paired, EVOLVED(cap24) > EVOLVED(cap12) at dev16",
+   "sesoi": 0.05
+  },
+  "H3_signal": {
+   "test": "paired, EVOLVED(dev16) > EVOLVED(dev4) at cap24",
+   "sesoi": 0.05
+  },
+  "H4_random_control": {
+   "test": "paired, EVOLVED > RANDOM at cap24/dev16",
+   "sesoi": 0.05
+  },
+  "H5_oracle_bound": {
+   "test": "ORACLE >= EVOLVED at every cell",
+   "sesoi": 0.0
+  }
+ },
+ "falsifiers": {
+  "H1": "EVOLVED <= FROZEN",
+  "H2": "cap24 <= cap12",
+  "H3": "dev16 <= dev4",
+  "H4": "RANDOM >= EVOLVED",
+  "H5": "ORACLE < EVOLVED"
+ },
+ "honesty": [
+  "constructive microcosm",
+  "deterministic, 0 model calls",
+  "same team",
+  "no external attestation",
+  "a phase diagram is not intelligence"
+ ]
+}

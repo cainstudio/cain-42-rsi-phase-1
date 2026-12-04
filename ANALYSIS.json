@@ -1,0 +1,211 @@
+{
+ "schema": "cain42.rsi_phase.analysis.v1",
+ "study": "RSI-PD-1",
+ "generated_at": "2026-12-04T13:14:32.119139Z",
+ "cells": {
+  "6|4|EVOLVED": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|4|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|4|RANDOM": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|4|ORACLE": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|8|EVOLVED": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|8|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|8|RANDOM": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|8|ORACLE": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|16|EVOLVED": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|16|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|16|RANDOM": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "6|16|ORACLE": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "12|4|EVOLVED": {
+   "mean_final": 2.3,
+   "n": 20
+  },
+  "12|4|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "12|4|RANDOM": {
+   "mean_final": 2.9,
+   "n": 20
+  },
+  "12|4|ORACLE": {
+   "mean_final": 7.55,
+   "n": 20
+  },
+  "12|8|EVOLVED": {
+   "mean_final": 3.4,
+   "n": 20
+  },
+  "12|8|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "12|8|RANDOM": {
+   "mean_final": 3.9,
+   "n": 20
+  },
+  "12|8|ORACLE": {
+   "mean_final": 7.5,
+   "n": 20
+  },
+  "12|16|EVOLVED": {
+   "mean_final": 3.25,
+   "n": 20
+  },
+  "12|16|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "12|16|RANDOM": {
+   "mean_final": 3.75,
+   "n": 20
+  },
+  "12|16|ORACLE": {
+   "mean_final": 7.35,
+   "n": 20
+  },
+  "24|4|EVOLVED": {
+   "mean_final": 2.3,
+   "n": 20
+  },
+  "24|4|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "24|4|RANDOM": {
+   "mean_final": 3,
+   "n": 20
+  },
+  "24|4|ORACLE": {
+   "mean_final": 11.55,
+   "n": 20
+  },
+  "24|8|EVOLVED": {
+   "mean_final": 4.1,
+   "n": 20
+  },
+  "24|8|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "24|8|RANDOM": {
+   "mean_final": 6.55,
+   "n": 20
+  },
+  "24|8|ORACLE": {
+   "mean_final": 11.4,
+   "n": 20
+  },
+  "24|16|EVOLVED": {
+   "mean_final": 7,
+   "n": 20
+  },
+  "24|16|FROZEN": {
+   "mean_final": 0,
+   "n": 20
+  },
+  "24|16|RANDOM": {
+   "mean_final": 7.55,
+   "n": 20
+  },
+  "24|16|ORACLE": {
+   "mean_final": 11.05,
+   "n": 20
+  }
+ },
+ "hypotheses": {
+  "H1_compounding": {
+   "cap12": {
+    "mean_diff": 3.4,
+    "wins": 19,
+    "losses": 0,
+    "n": 19,
+    "sign_p_one_sided": 1.91e-06
+   },
+   "cap24": {
+    "mean_diff": 4.1,
+    "wins": 20,
+    "losses": 0,
+    "n": 20,
+    "sign_p_one_sided": 9.5e-07
+   }
+  },
+  "H2_capacity": {
+   "mean_diff": 3.75,
+   "wins": 20,
+   "losses": 0,
+   "n": 20,
+   "sign_p_one_sided": 9.5e-07
+  },
+  "H3_signal": {
+   "mean_diff": 4.7,
+   "wins": 20,
+   "losses": 0,
+   "n": 20,
+   "sign_p_one_sided": 9.5e-07
+  },
+  "H4_random_control": {
+   "mean_diff": -0.55,
+   "wins": 9,
+   "losses": 10,
+   "n": 19,
+   "sign_p_one_sided": 0.67619705
+  },
+  "H5_oracle_bound": {
+   "violations": []
+  }
+ },
+ "verdicts": {
+  "H1_compounding": "SUPPORTED",
+  "H2_capacity": "SUPPORTED",
+  "H3_signal": "SUPPORTED",
+  "H4_random_control": "NOT_SUPPORTED",
+  "H5_oracle_bound": "SUPPORTED"
+ },
+ "rows": 2160,
+ "campaigns": 180,
+ "counts": {
+  "campaigns": 180,
+  "generation_rows": 2160,
+  "arm_task_trials": 25920,
+  "arms": 4,
+  "generations": 3,
+  "sealed_per_gen": 12
+ },
+ "limit": "Constructed permutation substrate; deterministic; same team; no external attestation. Capacity 6 is a floor (no room to admit)."
+}

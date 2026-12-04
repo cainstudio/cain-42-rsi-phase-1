@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.rsi_phase.manifest.v1",
+ "study": "RSI-PD-1",
+ "files": {
+  "PREREGISTRATION.json": "ba95f65abf830ee93a8f4743737c9838890c6c44d1746f0be367902ed33d25c2",
+  "SALT_COMMITMENT.txt": "c7f3437c37624308630be0cbdcbbc4f05809687a60448acebd033be33112d4e1",
+  "SALTS.json": "994e2e7e6b05b2e4fdcbea01a40909551bc91ae3873669ed4ac6d9841469e3ef",
+  "ROWS.jsonl": "ff1f69c3169eeb240a813b53747ecc8130c76d1cea0efec9ff27bd7d6f100f54",
+  "SUMMARY.json": "c6cda31dcb0bc3cc5c578ce5b75e92406249af21d58ff086a211ee2c00d35e85",
+  "ANALYSIS.json": "ea6f012b03b7bc1a1fcc9e328c6a40ddda8a2060a1664ee366594e984a77c1df"
+ }
+}
