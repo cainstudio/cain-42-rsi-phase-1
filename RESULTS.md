@@ -33,6 +33,6 @@ Compounding is real against a frozen library, and it is **capacity- and signal-l
 
 ## Limit
 
-Constructed permutation substrate; deterministic; same team wrote the engine and the verifier; **0 external attestations**. cap=6 is a floor (no room to admit). A phase diagram is not intelligence.
+Constructed permutation substrate; deterministic; same team wrote the engine and the verifier; internal study. cap=6 is a floor (no room to admit). A phase diagram is not intelligence.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.**
